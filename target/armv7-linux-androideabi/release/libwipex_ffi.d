@@ -1,0 +1,1 @@
+C:\Users\Krish\Downloads\wipeX\target\armv7-linux-androideabi\release\libwipex_ffi.rlib: C:\Users\Krish\Downloads\wipeX\wipex_core_mobile\src\lib.rs C:\Users\Krish\Downloads\wipeX\wipex_ffi\src\frb_generated.rs C:\Users\Krish\Downloads\wipeX\wipex_ffi\src\lib.rs

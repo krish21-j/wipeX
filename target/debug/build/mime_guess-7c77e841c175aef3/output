@@ -1,0 +1,1 @@
+cargo:rustc-env=MIME_TYPES_GENERATED_PATH=C:\Users\Krish\Downloads\wipeX\target\debug\build\mime_guess-7c77e841c175aef3\out\mime_types_generated.rs

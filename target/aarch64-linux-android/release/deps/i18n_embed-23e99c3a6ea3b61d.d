@@ -1,0 +1,11 @@
+C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\deps\i18n_embed-23e99c3a6ea3b61d.d: C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\lib.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\assets.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\requester.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\util.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\fluent.rs
+
+C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\deps\libi18n_embed-23e99c3a6ea3b61d.rlib: C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\lib.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\assets.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\requester.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\util.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\fluent.rs
+
+C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\deps\libi18n_embed-23e99c3a6ea3b61d.rmeta: C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\lib.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\assets.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\requester.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\util.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\fluent.rs
+
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\lib.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\assets.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\requester.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\util.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i18n-embed-0.16.0\src\fluent.rs:

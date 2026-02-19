@@ -1,0 +1,1 @@
+cargo:rustc-env=MIME_TYPES_GENERATED_PATH=C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\mime_guess-992c74a23144ca3c\out\mime_types_generated.rs

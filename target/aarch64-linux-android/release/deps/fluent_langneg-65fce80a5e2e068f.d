@@ -1,0 +1,10 @@
+C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\deps\fluent_langneg-65fce80a5e2e068f.d: C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\lib.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\accepted_languages.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\negotiate\mod.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\negotiate\likely_subtags.rs
+
+C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\deps\libfluent_langneg-65fce80a5e2e068f.rlib: C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\lib.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\accepted_languages.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\negotiate\mod.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\negotiate\likely_subtags.rs
+
+C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\deps\libfluent_langneg-65fce80a5e2e068f.rmeta: C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\lib.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\accepted_languages.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\negotiate\mod.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\negotiate\likely_subtags.rs
+
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\lib.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\accepted_languages.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\negotiate\mod.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fluent-langneg-0.13.0\src\negotiate\likely_subtags.rs:

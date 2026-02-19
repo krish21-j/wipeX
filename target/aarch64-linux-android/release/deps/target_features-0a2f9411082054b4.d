@@ -1,0 +1,13 @@
+C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\deps\target_features-0a2f9411082054b4.d: C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-features-0.1.6\src\lib.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-features-0.1.6\src\simd.rs C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\target-features-d4694294952211b7\out/generated.md C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\target-features-d4694294952211b7\out/generated.rs C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\target-features-d4694294952211b7\out/docs.rs
+
+C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\deps\libtarget_features-0a2f9411082054b4.rlib: C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-features-0.1.6\src\lib.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-features-0.1.6\src\simd.rs C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\target-features-d4694294952211b7\out/generated.md C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\target-features-d4694294952211b7\out/generated.rs C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\target-features-d4694294952211b7\out/docs.rs
+
+C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\deps\libtarget_features-0a2f9411082054b4.rmeta: C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-features-0.1.6\src\lib.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-features-0.1.6\src\simd.rs C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\target-features-d4694294952211b7\out/generated.md C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\target-features-d4694294952211b7\out/generated.rs C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\target-features-d4694294952211b7\out/docs.rs
+
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-features-0.1.6\src\lib.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-features-0.1.6\src\simd.rs:
+C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\target-features-d4694294952211b7\out/generated.md:
+C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\target-features-d4694294952211b7\out/generated.rs:
+C:\Users\Krish\Downloads\wipeX\target\aarch64-linux-android\release\build\target-features-d4694294952211b7\out/docs.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\Krish\\Downloads\\wipeX\\target\\aarch64-linux-android\\release\\build\\target-features-d4694294952211b7\\out

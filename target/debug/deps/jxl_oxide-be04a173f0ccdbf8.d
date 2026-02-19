@@ -1,0 +1,11 @@
+C:\Users\Krish\Downloads\wipeX\target\debug\deps\jxl_oxide-be04a173f0ccdbf8.d: C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\lib.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\aux_box.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\aux_box\exif.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\aux_box\jbrd.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\fb.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\integration.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\integration\image.rs
+
+C:\Users\Krish\Downloads\wipeX\target\debug\deps\libjxl_oxide-be04a173f0ccdbf8.rmeta: C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\lib.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\aux_box.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\aux_box\exif.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\aux_box\jbrd.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\fb.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\integration.rs C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\integration\image.rs
+
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\lib.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\aux_box.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\aux_box\exif.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\aux_box\jbrd.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\fb.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\integration.rs:
+C:\Users\Krish\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jxl-oxide-0.12.4\src\integration\image.rs:
